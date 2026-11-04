@@ -1,0 +1,741 @@
+// Conga_Bright_Performance.sfz
+// 由 exs2sfz 0.2.1 从 Logic Pro EXS24 音色转换
+// 源文件: Conga Bright Performance.exs
+// regions: 548 / groups: 26
+
+<global>
+// Logic master volume -6 dB 未写入（SFZ 里会与 region 音量叠加规则冲突），需要时手动调 volume
+// 26 个组的包络偏移字段越界（例：0/0/0/210），已按“未设置”忽略；Logic 12 会在 release 字段写常量 210，那不是可用的偏移量
+polyphony=16
+bend_up=200
+
+// ---------------- group 0
+<group>
+group_label="~Conga Bright Low:tb_basstone"
+group=5
+off_by=5
+
+<region> sample=samples/0001_tb_basstone_k57_1-6.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=1 hivel=6 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0002_tb_basstone_k57_7-12.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=7 hivel=12 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0003_tb_basstone_k57_13-18.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=13 hivel=18 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0004_tb_basstone_k57_19-24.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=19 hivel=24 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0005_tb_basstone_k57_25-30.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=25 hivel=30 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0006_tb_basstone_k57_31-36.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=31 hivel=36 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0007_tb_basstone_k57_37-42.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=37 hivel=42 volume=-11 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0008_tb_basstone_k57_43-48.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=43 hivel=48 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0009_tb_basstone_k57_49-54.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=49 hivel=54 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0010_tb_basstone_k57_55-60.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=55 hivel=60 volume=-11 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0011_tb_basstone_k57_61-66.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=61 hivel=66 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0012_tb_basstone_k57_67-72.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=67 hivel=72 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0013_tb_basstone_k57_73-78.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=73 hivel=78 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0014_tb_basstone_k57_79-84.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=79 hivel=84 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0015_tb_basstone_k57_85-90.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=85 hivel=90 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0016_tb_basstone_k57_91-96.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=91 hivel=96 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0017_tb_basstone_k57_97-102.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=97 hivel=102 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0018_tb_basstone_k57_103-108.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=103 hivel=108 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0019_tb_basstone_k57_109-114.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=109 hivel=114 volume=-11 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0020_tb_basstone_k57_115-120.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=115 hivel=120 volume=-13 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0021_tb_basstone_k57_121-127.flac lokey=57 hikey=57 pitch_keycenter=57 lovel=121 hivel=127 volume=-12 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+
+// ---------------- group 1
+<group>
+group_label="~Conga Bright High:qt_openslap_s1"
+group=6
+off_by=6
+
+<region> sample=samples/0022_qt_openslap_s1_k66_1-7.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=1 hivel=7 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0023_qt_openslap_s1_k66_8-13.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=8 hivel=13 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0024_qt_openslap_s1_k66_14-19.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=14 hivel=19 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0025_qt_openslap_s1_k66_20-25.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=20 hivel=25 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0026_qt_openslap_s1_k66_26-31.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=26 hivel=31 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0027_qt_openslap_s1_k66_32-37.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=32 hivel=37 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0028_qt_openslap_s1_k66_38-43.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=38 hivel=43 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0029_qt_openslap_s1_k66_44-49.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=44 hivel=49 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0030_qt_openslap_s1_k66_50-55.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=50 hivel=55 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0031_qt_openslap_s1_k66_56-61.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=56 hivel=61 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0032_qt_openslap_s1_k66_62-67.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=62 hivel=67 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0033_qt_openslap_s1_k66_68-73.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=68 hivel=73 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0034_qt_openslap_s1_k66_74-79.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=74 hivel=79 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0035_qt_openslap_s1_k66_80-85.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=80 hivel=85 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0036_qt_openslap_s1_k66_86-91.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=86 hivel=91 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0037_qt_openslap_s1_k66_92-97.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=92 hivel=97 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0038_qt_openslap_s1_k66_98-103.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=98 hivel=103 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0039_qt_openslap_s1_k66_104-109.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=104 hivel=109 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0040_qt_openslap_s1_k66_110-115.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=110 hivel=115 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0041_qt_openslap_s1_k66_116-121.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=116 hivel=121 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0042_qt_openslap_s1_k66_122-127.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=122 hivel=127 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+
+// ---------------- group 2
+<group>
+group_label="~Conga Bright High:qt_openslap_s3"
+group=6
+off_by=6
+
+<region> sample=samples/0043_qt_openslap_s3_k66_1-7.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=1 hivel=7 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0044_qt_openslap_s3_k66_8-13.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=8 hivel=13 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0045_qt_openslap_s3_k66_14-19.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=14 hivel=19 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0046_qt_openslap_s3_k66_20-25.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=20 hivel=25 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0047_qt_openslap_s3_k66_26-31.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=26 hivel=31 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0048_qt_openslap_s3_k66_32-37.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=32 hivel=37 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0049_qt_openslap_s3_k66_38-43.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=38 hivel=43 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0050_qt_openslap_s3_k66_44-49.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=44 hivel=49 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0051_qt_openslap_s3_k66_50-55.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=50 hivel=55 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0052_qt_openslap_s3_k66_56-61.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=56 hivel=61 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0053_qt_openslap_s3_k66_62-67.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=62 hivel=67 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0054_qt_openslap_s3_k66_68-73.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=68 hivel=73 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0055_qt_openslap_s3_k66_74-79.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=74 hivel=79 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0056_qt_openslap_s3_k66_80-85.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=80 hivel=85 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0057_qt_openslap_s3_k66_86-91.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=86 hivel=91 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0058_qt_openslap_s3_k66_92-97.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=92 hivel=97 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0059_qt_openslap_s3_k66_98-103.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=98 hivel=103 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0060_qt_openslap_s3_k66_104-109.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=104 hivel=109 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0061_qt_openslap_s3_k66_110-115.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=110 hivel=115 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0062_qt_openslap_s3_k66_116-121.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=116 hivel=121 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0063_qt_openslap_s3_k66_122-127.flac lokey=66 hikey=66 pitch_keycenter=66 lovel=122 hivel=127 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+
+// ---------------- group 3
+<group>
+group_label="~Conga Bright Low:tb_fh_fingertip"
+group=5
+off_by=5
+
+<region> sample=samples/0064_tb_fh_fingertip_k59_1-6.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=1 hivel=6 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0065_tb_fh_fingertip_k59_7-12.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=7 hivel=12 volume=-12 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0066_tb_fh_fingertip_k59_13-18.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=13 hivel=18 volume=-12 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0067_tb_fh_fingertip_k59_19-24.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=19 hivel=24 volume=-12 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0068_tb_fh_fingertip_k59_25-30.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=25 hivel=30 volume=-12 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0069_tb_fh_fingertip_k59_31-36.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=31 hivel=36 volume=-12 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0070_tb_fh_fingertip_k59_37-42.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=37 hivel=42 volume=-12 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0071_tb_fh_fingertip_k59_43-48.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=43 hivel=48 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0072_tb_fh_fingertip_k59_49-54.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=49 hivel=54 volume=-11 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0073_tb_fh_fingertip_k59_55-60.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=55 hivel=60 volume=-11 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0074_tb_fh_fingertip_k59_61-66.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=61 hivel=66 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0075_tb_fh_fingertip_k59_67-72.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=67 hivel=72 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0076_tb_fh_fingertip_k59_73-78.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=73 hivel=78 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0077_tb_fh_fingertip_k59_79-84.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=79 hivel=84 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0078_tb_fh_fingertip_k59_85-90.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=85 hivel=90 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0079_tb_fh_fingertip_k59_91-96.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=91 hivel=96 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0080_tb_fh_fingertip_k59_97-102.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=97 hivel=102 volume=-12 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0081_tb_fh_fingertip_k59_103-108.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=103 hivel=108 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0082_tb_fh_fingertip_k59_109-114.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=109 hivel=114 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0083_tb_fh_fingertip_k59_115-120.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=115 hivel=120 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0084_tb_fh_fingertip_k59_121-127.flac lokey=59 hikey=59 pitch_keycenter=59 lovel=121 hivel=127 volume=-7 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+
+// ---------------- group 4
+<group>
+group_label="~Conga Bright High:qt_opentone_s1"
+group=6
+off_by=6
+
+<region> sample=samples/0085_qt_opentone_s1_k65_1-7.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=1 hivel=7 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0086_qt_opentone_s1_k65_8-13.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=8 hivel=13 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0087_qt_opentone_s1_k65_14-19.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=14 hivel=19 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0088_qt_opentone_s1_k65_20-25.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=20 hivel=25 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0089_qt_opentone_s1_k65_26-31.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=26 hivel=31 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0090_qt_opentone_s1_k65_32-37.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=32 hivel=37 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0091_qt_opentone_s1_k65_38-43.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=38 hivel=43 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0092_qt_opentone_s1_k65_44-49.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=44 hivel=49 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0093_qt_opentone_s1_k65_50-55.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=50 hivel=55 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0094_qt_opentone_s1_k65_56-61.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=56 hivel=61 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0095_qt_opentone_s1_k65_62-67.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=62 hivel=67 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0096_qt_opentone_s1_k65_68-73.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=68 hivel=73 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0097_qt_opentone_s1_k65_74-79.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=74 hivel=79 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0098_qt_opentone_s1_k65_80-85.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=80 hivel=85 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0099_qt_opentone_s1_k65_86-91.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=86 hivel=91 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0100_qt_opentone_s1_k65_92-97.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=92 hivel=97 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0101_qt_opentone_s1_k65_98-103.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=98 hivel=103 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0102_qt_opentone_s1_k65_104-109.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=104 hivel=109 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0103_qt_opentone_s1_k65_110-115.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=110 hivel=115 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0104_qt_opentone_s1_k65_116-121.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=116 hivel=121 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0105_qt_opentone_s1_k65_122-127.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=122 hivel=127 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+
+// ---------------- group 5
+<group>
+group_label="~Conga Bright Low:tb_fh_heel"
+group=5
+off_by=5
+
+<region> sample=samples/0106_tb_fh_heel_k58_1-6.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=1 hivel=6 volume=-13 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0107_tb_fh_heel_k58_7-12.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=7 hivel=12 volume=-11 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0108_tb_fh_heel_k58_13-18.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=13 hivel=18 volume=-11 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0109_tb_fh_heel_k58_19-24.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=19 hivel=24 volume=-13 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0110_tb_fh_heel_k58_25-30.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=25 hivel=30 volume=-11 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0111_tb_fh_heel_k58_31-36.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=31 hivel=36 volume=-12 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0112_tb_fh_heel_k58_37-42.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=37 hivel=42 volume=-12 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0113_tb_fh_heel_k58_43-48.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=43 hivel=48 volume=-11 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0114_tb_fh_heel_k58_49-54.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=49 hivel=54 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0115_tb_fh_heel_k58_55-60.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=55 hivel=60 volume=-11 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0116_tb_fh_heel_k58_61-66.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=61 hivel=66 volume=-12 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0117_tb_fh_heel_k58_67-72.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=67 hivel=72 volume=-12 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0118_tb_fh_heel_k58_73-78.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=73 hivel=78 volume=-11 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0119_tb_fh_heel_k58_79-84.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=79 hivel=84 volume=-13 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0120_tb_fh_heel_k58_85-90.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=85 hivel=90 volume=-12 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0121_tb_fh_heel_k58_91-96.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=91 hivel=96 volume=-12 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0122_tb_fh_heel_k58_97-102.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=97 hivel=102 volume=-12 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0123_tb_fh_heel_k58_103-108.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=103 hivel=108 volume=-13 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0124_tb_fh_heel_k58_109-114.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=109 hivel=114 volume=-13 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0125_tb_fh_heel_k58_115-120.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=115 hivel=120 volume=-15 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0126_tb_fh_heel_k58_121-127.flac lokey=58 hikey=58 pitch_keycenter=58 lovel=121 hivel=127 volume=-15 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+
+// ---------------- group 6
+<group>
+group_label="~Conga Bright Low:tb_opentone_s3"
+group=5
+off_by=5
+
+<region> sample=samples/0127_tb_opentone_s3_k53_1-4.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=1 hivel=4 volume=6 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0128_tb_opentone_s3_k53_5-9.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=5 hivel=9 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0129_tb_opentone_s3_k53_10-14.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=10 hivel=14 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0130_tb_opentone_s3_k53_15-19.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=15 hivel=19 volume=1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0131_tb_opentone_s3_k53_20-24.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=20 hivel=24 volume=1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0132_tb_opentone_s3_k53_25-29.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=25 hivel=29 volume=1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0133_tb_opentone_s3_k53_30-34.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=30 hivel=34 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0134_tb_opentone_s3_k53_35-39.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=35 hivel=39 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0135_tb_opentone_s3_k53_40-43.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=40 hivel=43 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0136_tb_opentone_s3_k53_44-48.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=44 hivel=48 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0137_tb_opentone_s3_k53_49-53.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=49 hivel=53 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0138_tb_opentone_s3_k53_54-58.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=54 hivel=58 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0139_tb_opentone_s3_k53_59-63.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=59 hivel=63 volume=1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0140_tb_opentone_s3_k53_64-68.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=64 hivel=68 volume=1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0141_tb_opentone_s3_k53_69-73.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=69 hivel=73 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0142_tb_opentone_s3_k53_74-78.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=74 hivel=78 volume=1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0143_tb_opentone_s3_k53_79-83.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=79 hivel=83 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0144_tb_opentone_s3_k53_84-87.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=84 hivel=87 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0145_tb_opentone_s3_k53_88-92.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=88 hivel=92 volume=1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0146_tb_opentone_s3_k53_93-97.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=93 hivel=97 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0147_tb_opentone_s3_k53_98-102.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=98 hivel=102 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0148_tb_opentone_s3_k53_103-107.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=103 hivel=107 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0149_tb_opentone_s3_k53_108-112.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=108 hivel=112 volume=1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0150_tb_opentone_s3_k53_113-117.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=113 hivel=117 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0151_tb_opentone_s3_k53_118-122.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=118 hivel=122 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0152_tb_opentone_s3_k53_123-127.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=123 hivel=127 volume=1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+
+// ---------------- group 7
+<group>
+group_label="~Conga Bright Low:tb_openslap_s3"
+group=5
+off_by=5
+
+<region> sample=samples/0153_tb_openslap_s3_k54_1-4.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=1 hivel=4 volume=0 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0154_tb_openslap_s3_k54_5-9.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=5 hivel=9 volume=-3 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0155_tb_openslap_s3_k54_10-14.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=10 hivel=14 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0156_tb_openslap_s3_k54_15-19.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=15 hivel=19 volume=-6 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0157_tb_openslap_s3_k54_20-24.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=20 hivel=24 volume=-3 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0158_tb_openslap_s3_k54_25-29.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=25 hivel=29 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0159_tb_openslap_s3_k54_30-34.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=30 hivel=34 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0160_tb_openslap_s3_k54_35-39.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=35 hivel=39 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0161_tb_openslap_s3_k54_40-43.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=40 hivel=43 volume=-5 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0162_tb_openslap_s3_k54_44-48.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=44 hivel=48 volume=-3 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0163_tb_openslap_s3_k54_49-53.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=49 hivel=53 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0164_tb_openslap_s3_k54_54-58.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=54 hivel=58 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0165_tb_openslap_s3_k54_59-63.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=59 hivel=63 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0166_tb_openslap_s3_k54_64-68.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=64 hivel=68 volume=-3 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0167_tb_openslap_s3_k54_69-73.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=69 hivel=73 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0168_tb_openslap_s3_k54_74-78.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=74 hivel=78 volume=-3 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0169_tb_openslap_s3_k54_79-83.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=79 hivel=83 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0170_tb_openslap_s3_k54_84-87.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=84 hivel=87 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0171_tb_openslap_s3_k54_88-92.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=88 hivel=92 volume=-3 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0172_tb_openslap_s3_k54_93-97.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=93 hivel=97 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0173_tb_openslap_s3_k54_98-102.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=98 hivel=102 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0174_tb_openslap_s3_k54_103-107.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=103 hivel=107 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0175_tb_openslap_s3_k54_108-112.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=108 hivel=112 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0176_tb_openslap_s3_k54_113-117.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=113 hivel=117 volume=-3 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0177_tb_openslap_s3_k54_118-122.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=118 hivel=122 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0178_tb_openslap_s3_k54_123-127.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=123 hivel=127 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+
+// ---------------- group 8
+<group>
+group_label="~Conga Bright High:qt_opentone_s3"
+group=6
+off_by=6
+
+<region> sample=samples/0179_qt_opentone_s3_k65_1-7.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=1 hivel=7 volume=4 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0180_qt_opentone_s3_k65_8-13.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=8 hivel=13 volume=3 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0181_qt_opentone_s3_k65_14-19.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=14 hivel=19 volume=3 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0182_qt_opentone_s3_k65_20-25.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=20 hivel=25 volume=3 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0183_qt_opentone_s3_k65_26-31.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=26 hivel=31 volume=3 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0184_qt_opentone_s3_k65_32-37.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=32 hivel=37 volume=3 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0185_qt_opentone_s3_k65_38-43.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=38 hivel=43 volume=3 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0186_qt_opentone_s3_k65_44-49.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=44 hivel=49 volume=3 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0187_qt_opentone_s3_k65_50-55.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=50 hivel=55 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0188_qt_opentone_s3_k65_56-61.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=56 hivel=61 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0189_qt_opentone_s3_k65_62-67.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=62 hivel=67 volume=3 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0190_qt_opentone_s3_k65_68-73.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=68 hivel=73 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0191_qt_opentone_s3_k65_74-79.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=74 hivel=79 volume=3 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0192_qt_opentone_s3_k65_80-85.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=80 hivel=85 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0193_qt_opentone_s3_k65_86-91.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=86 hivel=91 volume=3 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0194_qt_opentone_s3_k65_92-97.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=92 hivel=97 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0195_qt_opentone_s3_k65_98-103.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=98 hivel=103 volume=3 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0196_qt_opentone_s3_k65_104-109.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=104 hivel=109 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0197_qt_opentone_s3_k65_110-115.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=110 hivel=115 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0198_qt_opentone_s3_k65_116-121.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=116 hivel=121 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0199_qt_opentone_s3_k65_122-127.flac lokey=65 hikey=65 pitch_keycenter=65 lovel=122 hivel=127 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+
+// ---------------- group 9
+<group>
+group_label="~Conga Bright Low:tb_opentone_s1"
+group=5
+off_by=5
+
+<region> sample=samples/0200_tb_opentone_s1_k53_1-7.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=1 hivel=7 volume=2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0201_tb_opentone_s1_k53_8-14.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=8 hivel=14 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0202_tb_opentone_s1_k53_15-21.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=15 hivel=21 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0203_tb_opentone_s1_k53_22-28.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=22 hivel=28 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0204_tb_opentone_s1_k53_29-35.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=29 hivel=35 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0205_tb_opentone_s1_k53_36-42.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=36 hivel=42 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0206_tb_opentone_s1_k53_43-49.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=43 hivel=49 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0207_tb_opentone_s1_k53_50-56.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=50 hivel=56 volume=1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0208_tb_opentone_s1_k53_57-63.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=57 hivel=63 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0209_tb_opentone_s1_k53_64-70.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=64 hivel=70 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0210_tb_opentone_s1_k53_71-77.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=71 hivel=77 volume=0 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0211_tb_opentone_s1_k53_78-84.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=78 hivel=84 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0212_tb_opentone_s1_k53_85-91.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=85 hivel=91 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0213_tb_opentone_s1_k53_92-98.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=92 hivel=98 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0214_tb_opentone_s1_k53_99-105.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=99 hivel=105 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0215_tb_opentone_s1_k53_106-112.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=106 hivel=112 volume=0 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0216_tb_opentone_s1_k53_113-119.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=113 hivel=119 volume=0 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0217_tb_opentone_s1_k53_120-127.flac lokey=53 hikey=53 pitch_keycenter=53 lovel=120 hivel=127 volume=0 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+
+// ---------------- group 10
+<group>
+group_label="~Conga Bright Low:tb_closeslap_s1"
+group=5
+off_by=5
+
+<region> sample=samples/0218_tb_closeslap_s1_k55_1-7.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=1 hivel=7 volume=-4 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0219_tb_closeslap_s1_k55_8-14.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=8 hivel=14 volume=-5 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0220_tb_closeslap_s1_k55_15-21.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=15 hivel=21 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0221_tb_closeslap_s1_k55_22-28.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=22 hivel=28 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0222_tb_closeslap_s1_k55_29-35.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=29 hivel=35 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0223_tb_closeslap_s1_k55_36-42.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=36 hivel=42 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0224_tb_closeslap_s1_k55_43-49.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=43 hivel=49 volume=-4 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0225_tb_closeslap_s1_k55_50-56.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=50 hivel=56 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0226_tb_closeslap_s1_k55_57-63.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=57 hivel=63 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0227_tb_closeslap_s1_k55_64-70.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=64 hivel=70 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0228_tb_closeslap_s1_k55_71-77.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=71 hivel=77 volume=0 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0229_tb_closeslap_s1_k55_78-84.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=78 hivel=84 volume=-3 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0230_tb_closeslap_s1_k55_85-91.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=85 hivel=91 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0231_tb_closeslap_s1_k55_92-98.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=92 hivel=98 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0232_tb_closeslap_s1_k55_99-105.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=99 hivel=105 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0233_tb_closeslap_s1_k55_106-112.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=106 hivel=112 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0234_tb_closeslap_s1_k55_113-119.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=113 hivel=119 volume=-3 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0235_tb_closeslap_s1_k55_120-127.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=120 hivel=127 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+
+// ---------------- group 11
+<group>
+group_label="~Conga Bright High: qt_tiptones_rim"
+group=6
+off_by=6
+
+<region> sample=samples/0236_qt_tiptones_rim_k73_1-6.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=1 hivel=6 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0237_qt_tiptones_rim_k73_7-12.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=7 hivel=12 volume=-7 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0238_qt_tiptones_rim_k73_13-18.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=13 hivel=18 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0239_qt_tiptones_rim_k73_19-23.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=19 hivel=23 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0240_qt_tiptones_rim_k73_24-29.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=24 hivel=29 volume=-7 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0241_qt_tiptones_rim_k73_30-35.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=30 hivel=35 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0242_qt_tiptones_rim_k73_36-41.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=36 hivel=41 volume=-5 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0243_qt_tiptones_rim_k73_42-46.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=42 hivel=46 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0244_qt_tiptones_rim_k73_47-52.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=47 hivel=52 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0245_qt_tiptones_rim_k73_53-58.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=53 hivel=58 volume=-5 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0246_qt_tiptones_rim_k73_59-64.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=59 hivel=64 volume=-5 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0247_qt_tiptones_rim_k73_65-69.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=65 hivel=69 volume=-7 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0248_qt_tiptones_rim_k73_70-75.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=70 hivel=75 volume=-5 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0249_qt_tiptones_rim_k73_76-81.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=76 hivel=81 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0250_qt_tiptones_rim_k73_82-86.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=82 hivel=86 volume=-5 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0251_qt_tiptones_rim_k73_87-92.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=87 hivel=92 volume=-4 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0252_qt_tiptones_rim_k73_93-98.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=93 hivel=98 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0253_qt_tiptones_rim_k73_99-104.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=99 hivel=104 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0254_qt_tiptones_rim_k73_105-109.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=105 hivel=109 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0255_qt_tiptones_rim_k73_110-115.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=110 hivel=115 volume=-4 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0256_qt_tiptones_rim_k73_116-121.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=116 hivel=121 volume=-8 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0257_qt_tiptones_rim_k73_122-127.flac lokey=73 hikey=73 pitch_keycenter=73 lovel=122 hivel=127 volume=-7 pan=40 pitch_keytrack=0 loop_mode=one_shot
+
+// ---------------- group 12
+<group>
+group_label="~Conga Bright Low:tb_closeslap_s3"
+group=5
+off_by=5
+
+<region> sample=samples/0258_tb_closeslap_s3_k55_1-4.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=1 hivel=4 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0259_tb_closeslap_s3_k55_5-9.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=5 hivel=9 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0260_tb_closeslap_s3_k55_10-14.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=10 hivel=14 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0261_tb_closeslap_s3_k55_15-19.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=15 hivel=19 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0262_tb_closeslap_s3_k55_20-24.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=20 hivel=24 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0263_tb_closeslap_s3_k55_25-29.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=25 hivel=29 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0264_tb_closeslap_s3_k55_30-34.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=30 hivel=34 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0265_tb_closeslap_s3_k55_35-39.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=35 hivel=39 volume=-3 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0266_tb_closeslap_s3_k55_40-43.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=40 hivel=43 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0267_tb_closeslap_s3_k55_44-48.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=44 hivel=48 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0268_tb_closeslap_s3_k55_49-53.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=49 hivel=53 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0269_tb_closeslap_s3_k55_54-58.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=54 hivel=58 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0270_tb_closeslap_s3_k55_59-63.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=59 hivel=63 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0271_tb_closeslap_s3_k55_64-68.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=64 hivel=68 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0272_tb_closeslap_s3_k55_69-73.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=69 hivel=73 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0273_tb_closeslap_s3_k55_74-78.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=74 hivel=78 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0274_tb_closeslap_s3_k55_79-83.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=79 hivel=83 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0275_tb_closeslap_s3_k55_84-87.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=84 hivel=87 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0276_tb_closeslap_s3_k55_88-92.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=88 hivel=92 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0277_tb_closeslap_s3_k55_93-97.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=93 hivel=97 volume=-3 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0278_tb_closeslap_s3_k55_98-102.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=98 hivel=102 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0279_tb_closeslap_s3_k55_103-107.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=103 hivel=107 volume=-3 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0280_tb_closeslap_s3_k55_108-112.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=108 hivel=112 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0281_tb_closeslap_s3_k55_113-117.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=113 hivel=117 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0282_tb_closeslap_s3_k55_118-122.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=118 hivel=122 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0283_tb_closeslap_s3_k55_123-127.flac lokey=55 hikey=55 pitch_keycenter=55 lovel=123 hivel=127 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+
+// ---------------- group 13
+<group>
+group_label="~Conga Bright High:qt_tiptones_oc"
+group=6
+off_by=6
+
+<region> sample=samples/0284_qt_tiptones_oc_k72_1-7.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=1 hivel=7 volume=-5 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0285_qt_tiptones_oc_k72_8-13.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=8 hivel=13 volume=-7 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0286_qt_tiptones_oc_k72_14-19.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=14 hivel=19 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0287_qt_tiptones_oc_k72_20-25.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=20 hivel=25 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0288_qt_tiptones_oc_k72_26-31.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=26 hivel=31 volume=-7 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0289_qt_tiptones_oc_k72_32-37.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=32 hivel=37 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0290_qt_tiptones_oc_k72_38-43.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=38 hivel=43 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0291_qt_tiptones_oc_k72_44-49.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=44 hivel=49 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0292_qt_tiptones_oc_k72_50-55.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=50 hivel=55 volume=-5 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0293_qt_tiptones_oc_k72_56-61.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=56 hivel=61 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0294_qt_tiptones_oc_k72_62-67.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=62 hivel=67 volume=-4 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0295_qt_tiptones_oc_k72_68-73.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=68 hivel=73 volume=-5 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0296_qt_tiptones_oc_k72_74-79.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=74 hivel=79 volume=-5 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0297_qt_tiptones_oc_k72_80-85.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=80 hivel=85 volume=-5 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0298_qt_tiptones_oc_k72_86-91.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=86 hivel=91 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0299_qt_tiptones_oc_k72_92-97.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=92 hivel=97 volume=-5 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0300_qt_tiptones_oc_k72_98-103.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=98 hivel=103 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0301_qt_tiptones_oc_k72_104-109.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=104 hivel=109 volume=-6 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0302_qt_tiptones_oc_k72_110-115.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=110 hivel=115 volume=-5 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0303_qt_tiptones_oc_k72_116-121.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=116 hivel=121 volume=-5 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0304_qt_tiptones_oc_k72_122-127.flac lokey=72 hikey=72 pitch_keycenter=72 lovel=122 hivel=127 volume=-7 pan=40 pitch_keytrack=0 loop_mode=one_shot
+
+// ---------------- group 14
+<group>
+group_label="~Conga Bright High:qt_closeslap_s3"
+group=6
+off_by=6
+
+<region> sample=samples/0305_qt_closeslap_s3_k67_1-7.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=1 hivel=7 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0306_qt_closeslap_s3_k67_8-13.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=8 hivel=13 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0307_qt_closeslap_s3_k67_14-19.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=14 hivel=19 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0308_qt_closeslap_s3_k67_20-26.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=20 hivel=26 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0309_qt_closeslap_s3_k67_27-32.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=27 hivel=32 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0310_qt_closeslap_s3_k67_33-38.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=33 hivel=38 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0311_qt_closeslap_s3_k67_39-45.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=39 hivel=45 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0312_qt_closeslap_s3_k67_46-51.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=46 hivel=51 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0313_qt_closeslap_s3_k67_52-57.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=52 hivel=57 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0314_qt_closeslap_s3_k67_58-64.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=58 hivel=64 volume=-2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0315_qt_closeslap_s3_k67_65-70.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=65 hivel=70 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0316_qt_closeslap_s3_k67_71-76.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=71 hivel=76 volume=-2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0317_qt_closeslap_s3_k67_77-82.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=77 hivel=82 volume=-2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0318_qt_closeslap_s3_k67_83-89.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=83 hivel=89 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0319_qt_closeslap_s3_k67_90-95.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=90 hivel=95 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0320_qt_closeslap_s3_k67_96-101.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=96 hivel=101 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0321_qt_closeslap_s3_k67_102-108.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=102 hivel=108 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0322_qt_closeslap_s3_k67_109-114.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=109 hivel=114 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0323_qt_closeslap_s3_k67_115-120.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=115 hivel=120 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+<region> sample=samples/0324_qt_closeslap_s3_k67_121-127.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=121 hivel=127 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=1 loop_mode=one_shot
+
+// ---------------- group 15
+<group>
+group_label="~Conga Bright Low:tb_tiptones_rim"
+group=5
+off_by=5
+
+<region> sample=samples/0325_tb_tiptones_rim_k61_1-6.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=1 hivel=6 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0326_tb_tiptones_rim_k61_7-12.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=7 hivel=12 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0327_tb_tiptones_rim_k61_13-18.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=13 hivel=18 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0328_tb_tiptones_rim_k61_19-24.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=19 hivel=24 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0329_tb_tiptones_rim_k61_25-30.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=25 hivel=30 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0330_tb_tiptones_rim_k61_31-36.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=31 hivel=36 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0331_tb_tiptones_rim_k61_37-42.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=37 hivel=42 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0332_tb_tiptones_rim_k61_43-48.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=43 hivel=48 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0333_tb_tiptones_rim_k61_49-54.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=49 hivel=54 volume=-7 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0334_tb_tiptones_rim_k61_55-60.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=55 hivel=60 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0335_tb_tiptones_rim_k61_61-66.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=61 hivel=66 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0336_tb_tiptones_rim_k61_67-72.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=67 hivel=72 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0337_tb_tiptones_rim_k61_73-78.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=73 hivel=78 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0338_tb_tiptones_rim_k61_79-84.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=79 hivel=84 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0339_tb_tiptones_rim_k61_85-90.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=85 hivel=90 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0340_tb_tiptones_rim_k61_91-96.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=91 hivel=96 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0341_tb_tiptones_rim_k61_97-102.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=97 hivel=102 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0342_tb_tiptones_rim_k61_103-108.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=103 hivel=108 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0343_tb_tiptones_rim_k61_109-114.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=109 hivel=114 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0344_tb_tiptones_rim_k61_115-120.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=115 hivel=120 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0345_tb_tiptones_rim_k61_121-127.flac lokey=61 hikey=61 pitch_keycenter=61 lovel=121 hivel=127 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+
+// ---------------- group 16
+<group>
+group_label="~Conga Bright High:qt_basstone"
+group=6
+off_by=6
+
+<region> sample=samples/0346_qt_basstone_k69_1-6.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=1 hivel=6 volume=-10 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0347_qt_basstone_k69_7-12.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=7 hivel=12 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0348_qt_basstone_k69_13-18.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=13 hivel=18 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0349_qt_basstone_k69_19-24.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=19 hivel=24 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0350_qt_basstone_k69_25-30.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=25 hivel=30 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0351_qt_basstone_k69_31-36.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=31 hivel=36 volume=-10 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0352_qt_basstone_k69_37-42.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=37 hivel=42 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0353_qt_basstone_k69_43-48.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=43 hivel=48 volume=-10 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0354_qt_basstone_k69_49-54.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=49 hivel=54 volume=-10 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0355_qt_basstone_k69_55-60.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=55 hivel=60 volume=-11 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0356_qt_basstone_k69_61-66.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=61 hivel=66 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0357_qt_basstone_k69_67-72.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=67 hivel=72 volume=-10 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0358_qt_basstone_k69_73-78.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=73 hivel=78 volume=-8 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0359_qt_basstone_k69_79-84.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=79 hivel=84 volume=-8 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0360_qt_basstone_k69_85-90.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=85 hivel=90 volume=-11 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0361_qt_basstone_k69_91-96.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=91 hivel=96 volume=-10 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0362_qt_basstone_k69_97-102.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=97 hivel=102 volume=-7 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0363_qt_basstone_k69_103-108.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=103 hivel=108 volume=-10 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0364_qt_basstone_k69_109-114.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=109 hivel=114 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0365_qt_basstone_k69_115-120.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=115 hivel=120 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0366_qt_basstone_k69_121-127.flac lokey=69 hikey=69 pitch_keycenter=69 lovel=121 hivel=127 volume=-10 pan=40 pitch_keytrack=0 loop_mode=one_shot
+
+// ---------------- group 17
+<group>
+group_label="~Conga Bright Low:tb_tiptones_oc"
+group=5
+off_by=5
+
+<region> sample=samples/0367_tb_tiptones_oc_k60_1-6.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=1 hivel=6 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0368_tb_tiptones_oc_k60_7-12.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=7 hivel=12 volume=-7 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0369_tb_tiptones_oc_k60_13-18.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=13 hivel=18 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0370_tb_tiptones_oc_k60_19-24.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=19 hivel=24 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0371_tb_tiptones_oc_k60_25-30.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=25 hivel=30 volume=-11 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0372_tb_tiptones_oc_k60_31-36.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=31 hivel=36 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0373_tb_tiptones_oc_k60_37-42.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=37 hivel=42 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0374_tb_tiptones_oc_k60_43-48.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=43 hivel=48 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0375_tb_tiptones_oc_k60_49-54.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=49 hivel=54 volume=-9 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0376_tb_tiptones_oc_k60_55-60.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=55 hivel=60 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0377_tb_tiptones_oc_k60_61-66.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=61 hivel=66 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0378_tb_tiptones_oc_k60_67-72.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=67 hivel=72 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0379_tb_tiptones_oc_k60_73-78.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=73 hivel=78 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0380_tb_tiptones_oc_k60_79-84.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=79 hivel=84 volume=-10 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0381_tb_tiptones_oc_k60_85-90.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=85 hivel=90 volume=-5 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0382_tb_tiptones_oc_k60_91-96.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=91 hivel=96 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0383_tb_tiptones_oc_k60_97-102.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=97 hivel=102 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0384_tb_tiptones_oc_k60_103-108.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=103 hivel=108 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0385_tb_tiptones_oc_k60_109-114.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=109 hivel=114 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0386_tb_tiptones_oc_k60_115-120.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=115 hivel=120 volume=-7 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0387_tb_tiptones_oc_k60_121-127.flac lokey=60 hikey=60 pitch_keycenter=60 lovel=121 hivel=127 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+
+// ---------------- group 18
+<group>
+group_label="~Conga Bright High:qt_fh_heel"
+group=6
+off_by=6
+
+<region> sample=samples/0388_qt_fh_heel_k70_1-6.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=1 hivel=6 volume=-10 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0389_qt_fh_heel_k70_7-12.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=7 hivel=12 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0390_qt_fh_heel_k70_13-18.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=13 hivel=18 volume=-11 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0391_qt_fh_heel_k70_19-24.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=19 hivel=24 volume=-10 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0392_qt_fh_heel_k70_25-30.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=25 hivel=30 volume=-11 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0393_qt_fh_heel_k70_31-36.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=31 hivel=36 volume=-10 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0394_qt_fh_heel_k70_37-42.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=37 hivel=42 volume=-10 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0395_qt_fh_heel_k70_43-48.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=43 hivel=48 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0396_qt_fh_heel_k70_49-54.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=49 hivel=54 volume=-10 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0397_qt_fh_heel_k70_55-60.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=55 hivel=60 volume=-11 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0398_qt_fh_heel_k70_61-66.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=61 hivel=66 volume=-11 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0399_qt_fh_heel_k70_67-72.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=67 hivel=72 volume=-11 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0400_qt_fh_heel_k70_73-78.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=73 hivel=78 volume=-11 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0401_qt_fh_heel_k70_79-84.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=79 hivel=84 volume=-13 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0402_qt_fh_heel_k70_85-90.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=85 hivel=90 volume=-13 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0403_qt_fh_heel_k70_91-96.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=91 hivel=96 volume=-14 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0404_qt_fh_heel_k70_97-102.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=97 hivel=102 volume=-13 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0405_qt_fh_heel_k70_103-108.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=103 hivel=108 volume=-13 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0406_qt_fh_heel_k70_109-114.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=109 hivel=114 volume=-13 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0407_qt_fh_heel_k70_115-120.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=115 hivel=120 volume=-11 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0408_qt_fh_heel_k70_121-127.flac lokey=70 hikey=70 pitch_keycenter=70 lovel=121 hivel=127 volume=-12 pan=40 pitch_keytrack=0 loop_mode=one_shot
+
+// ---------------- group 19
+<group>
+group_label="~Conga Bright High:qt_closeslap_s1"
+group=6
+off_by=6
+
+<region> sample=samples/0409_qt_closeslap_s1_k67_1-8.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=1 hivel=8 volume=2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0410_qt_closeslap_s1_k67_9-16.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=9 hivel=16 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0411_qt_closeslap_s1_k67_17-24.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=17 hivel=24 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0412_qt_closeslap_s1_k67_25-32.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=25 hivel=32 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0413_qt_closeslap_s1_k67_33-40.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=33 hivel=40 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0414_qt_closeslap_s1_k67_41-48.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=41 hivel=48 volume=0 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0415_qt_closeslap_s1_k67_49-56.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=49 hivel=56 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0416_qt_closeslap_s1_k67_57-64.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=57 hivel=64 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0417_qt_closeslap_s1_k67_65-71.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=65 hivel=71 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0418_qt_closeslap_s1_k67_72-79.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=72 hivel=79 volume=-2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0419_qt_closeslap_s1_k67_80-87.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=80 hivel=87 volume=-2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0420_qt_closeslap_s1_k67_88-95.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=88 hivel=95 volume=-2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0421_qt_closeslap_s1_k67_96-103.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=96 hivel=103 volume=-2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0422_qt_closeslap_s1_k67_104-111.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=104 hivel=111 volume=-2 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0423_qt_closeslap_s1_k67_112-119.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=112 hivel=119 volume=1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0424_qt_closeslap_s1_k67_120-127.flac lokey=67 hikey=67 pitch_keycenter=67 lovel=120 hivel=127 volume=-1 pan=40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+
+// ---------------- group 20
+<group>
+group_label="~Conga Bright High:qt_muffledslap"
+group=6
+off_by=6
+
+<region> sample=samples/0425_qt_muffledslap_k68_1-6.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=1 hivel=6 volume=0 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0426_qt_muffledslap_k68_7-12.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=7 hivel=12 volume=-1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0427_qt_muffledslap_k68_13-18.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=13 hivel=18 volume=0 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0428_qt_muffledslap_k68_19-24.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=19 hivel=24 volume=-1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0429_qt_muffledslap_k68_25-30.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=25 hivel=30 volume=-1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0430_qt_muffledslap_k68_31-36.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=31 hivel=36 volume=0 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0431_qt_muffledslap_k68_37-42.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=37 hivel=42 volume=0 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0432_qt_muffledslap_k68_43-48.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=43 hivel=48 volume=-1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0433_qt_muffledslap_k68_49-54.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=49 hivel=54 volume=0 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0434_qt_muffledslap_k68_55-60.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=55 hivel=60 volume=1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0435_qt_muffledslap_k68_61-66.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=61 hivel=66 volume=0 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0436_qt_muffledslap_k68_67-72.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=67 hivel=72 volume=1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0437_qt_muffledslap_k68_73-78.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=73 hivel=78 volume=-1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0438_qt_muffledslap_k68_79-84.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=79 hivel=84 volume=0 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0439_qt_muffledslap_k68_85-90.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=85 hivel=90 volume=-2 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0440_qt_muffledslap_k68_91-96.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=91 hivel=96 volume=-1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0441_qt_muffledslap_k68_97-102.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=97 hivel=102 volume=-1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0442_qt_muffledslap_k68_103-108.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=103 hivel=108 volume=-2 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0443_qt_muffledslap_k68_109-114.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=109 hivel=114 volume=-1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0444_qt_muffledslap_k68_115-120.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=115 hivel=120 volume=-1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0445_qt_muffledslap_k68_121-127.flac lokey=68 hikey=68 pitch_keycenter=68 lovel=121 hivel=127 volume=-2 pan=40 pitch_keytrack=0 loop_mode=one_shot
+
+// ---------------- group 21
+<group>
+group_label="~Conga Bright Low:tb_muffledslap"
+group=5
+off_by=5
+
+<region> sample=samples/0446_tb_muffledslap_k56_1-6.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=1 hivel=6 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0447_tb_muffledslap_k56_7-12.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=7 hivel=12 volume=-1 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0448_tb_muffledslap_k56_13-18.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=13 hivel=18 volume=0 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0449_tb_muffledslap_k56_19-24.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=19 hivel=24 volume=-3 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0450_tb_muffledslap_k56_25-30.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=25 hivel=30 volume=-1 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0451_tb_muffledslap_k56_31-36.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=31 hivel=36 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0452_tb_muffledslap_k56_37-42.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=37 hivel=42 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0453_tb_muffledslap_k56_43-48.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=43 hivel=48 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0454_tb_muffledslap_k56_49-54.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=49 hivel=54 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0455_tb_muffledslap_k56_55-60.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=55 hivel=60 volume=-1 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0456_tb_muffledslap_k56_61-66.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=61 hivel=66 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0457_tb_muffledslap_k56_67-72.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=67 hivel=72 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0458_tb_muffledslap_k56_73-78.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=73 hivel=78 volume=-3 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0459_tb_muffledslap_k56_79-84.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=79 hivel=84 volume=-1 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0460_tb_muffledslap_k56_85-90.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=85 hivel=90 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0461_tb_muffledslap_k56_91-96.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=91 hivel=96 volume=-3 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0462_tb_muffledslap_k56_97-102.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=97 hivel=102 volume=-1 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0463_tb_muffledslap_k56_103-108.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=103 hivel=108 volume=-1 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0464_tb_muffledslap_k56_109-114.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=109 hivel=114 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0465_tb_muffledslap_k56_115-120.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=115 hivel=120 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0466_tb_muffledslap_k56_121-127.flac lokey=56 hikey=56 pitch_keycenter=56 lovel=121 hivel=127 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+
+// ---------------- group 22
+<group>
+group_label="~Conga Bright Low:tb_openslap_s1"
+group=5
+off_by=5
+
+<region> sample=samples/0467_tb_openslap_s1_k54_1-7.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=1 hivel=7 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0468_tb_openslap_s1_k54_8-14.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=8 hivel=14 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0469_tb_openslap_s1_k54_15-21.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=15 hivel=21 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0470_tb_openslap_s1_k54_22-28.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=22 hivel=28 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0471_tb_openslap_s1_k54_29-35.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=29 hivel=35 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0472_tb_openslap_s1_k54_36-42.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=36 hivel=42 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0473_tb_openslap_s1_k54_43-49.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=43 hivel=49 volume=-3 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0474_tb_openslap_s1_k54_50-56.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=50 hivel=56 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0475_tb_openslap_s1_k54_57-63.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=57 hivel=63 volume=-3 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0476_tb_openslap_s1_k54_64-70.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=64 hivel=70 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0477_tb_openslap_s1_k54_71-77.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=71 hivel=77 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0478_tb_openslap_s1_k54_78-84.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=78 hivel=84 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0479_tb_openslap_s1_k54_85-91.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=85 hivel=91 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0480_tb_openslap_s1_k54_92-98.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=92 hivel=98 volume=-4 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0481_tb_openslap_s1_k54_99-105.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=99 hivel=105 volume=-1 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0482_tb_openslap_s1_k54_106-112.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=106 hivel=112 volume=-5 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0483_tb_openslap_s1_k54_113-119.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=113 hivel=119 volume=-2 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+<region> sample=samples/0484_tb_openslap_s1_k54_120-127.flac lokey=54 hikey=54 pitch_keycenter=54 lovel=120 hivel=127 volume=-5 pan=-40 pitch_keytrack=0 seq_length=2 seq_position=2 loop_mode=one_shot
+
+// ---------------- group 23
+<group>
+group_label="~Conga Bright High:qt_fh_fingertip"
+group=6
+off_by=6
+
+<region> sample=samples/0485_qt_fh_fingertip_k71_1-6.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=1 hivel=6 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0486_qt_fh_fingertip_k71_7-12.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=7 hivel=12 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0487_qt_fh_fingertip_k71_13-18.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=13 hivel=18 volume=-8 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0488_qt_fh_fingertip_k71_19-24.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=19 hivel=24 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0489_qt_fh_fingertip_k71_25-30.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=25 hivel=30 volume=-8 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0490_qt_fh_fingertip_k71_31-36.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=31 hivel=36 volume=-7 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0491_qt_fh_fingertip_k71_37-42.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=37 hivel=42 volume=-8 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0492_qt_fh_fingertip_k71_43-48.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=43 hivel=48 volume=-10 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0493_qt_fh_fingertip_k71_49-54.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=49 hivel=54 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0494_qt_fh_fingertip_k71_55-60.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=55 hivel=60 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0495_qt_fh_fingertip_k71_61-66.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=61 hivel=66 volume=-8 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0496_qt_fh_fingertip_k71_67-72.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=67 hivel=72 volume=-8 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0497_qt_fh_fingertip_k71_73-78.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=73 hivel=78 volume=-7 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0498_qt_fh_fingertip_k71_79-84.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=79 hivel=84 volume=-8 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0499_qt_fh_fingertip_k71_85-90.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=85 hivel=90 volume=-8 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0500_qt_fh_fingertip_k71_91-96.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=91 hivel=96 volume=-9 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0501_qt_fh_fingertip_k71_97-102.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=97 hivel=102 volume=-7 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0502_qt_fh_fingertip_k71_103-108.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=103 hivel=108 volume=-11 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0503_qt_fh_fingertip_k71_109-114.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=109 hivel=114 volume=-7 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0504_qt_fh_fingertip_k71_115-120.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=115 hivel=120 volume=-11 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0505_qt_fh_fingertip_k71_121-127.flac lokey=71 hikey=71 pitch_keycenter=71 lovel=121 hivel=127 volume=-7 pan=40 pitch_keytrack=0 loop_mode=one_shot
+
+// ---------------- group 24
+<group>
+group_label="~Conga Bright Low:Performance"
+group=5
+off_by=5
+
+<region> sample=samples/0325_tb_tiptones_rim_k61_1-6.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=1 hivel=6 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0326_tb_tiptones_rim_k61_7-12.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=7 hivel=12 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0327_tb_tiptones_rim_k61_13-18.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=13 hivel=18 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0370_tb_tiptones_oc_k60_19-24.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=19 hivel=24 volume=-4 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0371_tb_tiptones_oc_k60_25-30.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=25 hivel=30 volume=-5 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0372_tb_tiptones_oc_k60_31-36.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=31 hivel=36 volume=-4 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0373_tb_tiptones_oc_k60_37-42.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=37 hivel=42 volume=-4 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0206_tb_opentone_s1_k53_43-49.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=43 hivel=49 volume=-8 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0207_tb_opentone_s1_k53_50-56.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=50 hivel=56 volume=-5 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0208_tb_opentone_s1_k53_57-63.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=57 hivel=63 volume=-7 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0209_tb_opentone_s1_k53_64-70.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=64 hivel=70 volume=-7 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0210_tb_opentone_s1_k53_71-77.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=71 hivel=77 volume=-6 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0211_tb_opentone_s1_k53_78-84.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=78 hivel=84 volume=-7 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0479_tb_openslap_s1_k54_85-91.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=85 hivel=90 tune=50 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0480_tb_openslap_s1_k54_92-98.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=91 hivel=96 tune=40 volume=-5 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0481_tb_openslap_s1_k54_99-105.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=97 hivel=102 tune=30 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0233_tb_closeslap_s1_k55_106-112.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=103 hivel=108 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0234_tb_closeslap_s1_k55_113-119.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=109 hivel=114 volume=-3 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0235_tb_closeslap_s1_k55_120-127.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=115 hivel=120 volume=-2 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0465_tb_muffledslap_k56_115-120.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=121 hivel=124 volume=0 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0466_tb_muffledslap_k56_121-127.flac lokey=48 hikey=48 pitch_keycenter=48 lovel=125 hivel=127 volume=0 pan=-40 pitch_keytrack=0 loop_mode=one_shot
+
+// ---------------- group 25
+<group>
+group_label="~Conga Bright High:Performance"
+group=6
+off_by=6
+
+<region> sample=samples/0236_qt_tiptones_rim_k73_1-6.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=1 hivel=6 volume=0 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0237_qt_tiptones_rim_k73_7-12.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=7 hivel=12 volume=-1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0238_qt_tiptones_rim_k73_13-18.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=13 hivel=18 volume=0 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0287_qt_tiptones_oc_k72_20-25.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=19 hivel=24 volume=0 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0288_qt_tiptones_oc_k72_26-31.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=25 hivel=30 volume=-1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0289_qt_tiptones_oc_k72_32-37.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=31 hivel=36 volume=0 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0290_qt_tiptones_oc_k72_38-43.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=37 hivel=42 volume=0 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0092_qt_opentone_s1_k65_44-49.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=43 hivel=48 volume=-2 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0093_qt_opentone_s1_k65_50-55.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=49 hivel=54 volume=-2 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0094_qt_opentone_s1_k65_56-61.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=55 hivel=60 volume=-3 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0095_qt_opentone_s1_k65_62-67.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=61 hivel=66 volume=-2 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0096_qt_opentone_s1_k65_68-73.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=67 hivel=72 volume=-2 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0097_qt_opentone_s1_k65_74-79.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=73 hivel=78 volume=-3 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0098_qt_opentone_s1_k65_80-85.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=79 hivel=84 volume=-3 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0036_qt_openslap_s1_k66_86-91.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=85 hivel=90 volume=-1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0037_qt_openslap_s1_k66_92-97.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=91 hivel=96 volume=-2 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0038_qt_openslap_s1_k66_98-103.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=97 hivel=102 volume=-1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0422_qt_closeslap_s1_k67_104-111.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=103 hivel=108 volume=-2 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0423_qt_closeslap_s1_k67_112-119.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=109 hivel=114 volume=1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0424_qt_closeslap_s1_k67_120-127.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=115 hivel=120 volume=-1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0444_qt_muffledslap_k68_115-120.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=121 hivel=124 volume=1 pan=40 pitch_keytrack=0 loop_mode=one_shot
+<region> sample=samples/0445_qt_muffledslap_k68_121-127.flac lokey=49 hikey=49 pitch_keycenter=49 lovel=125 hivel=127 volume=0 pan=40 pitch_keytrack=0 loop_mode=one_shot
+
