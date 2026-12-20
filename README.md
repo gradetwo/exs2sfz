@@ -1,5 +1,7 @@
 # exs2sfz
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 **English** | [简体中文](README.zh-CN.md)
 
 Convert **Logic Pro EXS24 / Sampler instruments (`.exs`) to SFZ**, and transcode the samples to **FLAC** in bulk.
@@ -874,7 +876,7 @@ tests/pipeline.rs      end-to-end tests
 
 ## 14. License
 
-MIT, see [LICENSE](LICENSE).
+MITNC-1.0, see [LICENSE](LICENSE).
 
 ```
 Copyright (c) 2026 exs2sfz contributors
