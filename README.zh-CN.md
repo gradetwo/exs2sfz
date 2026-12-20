@@ -832,7 +832,7 @@ tests/pipeline.rs      端到端测试
 
 ## 14. 协议
 
-MIT，见 [LICENSE](LICENSE)。
+MITNC-1.0，见 [LICENSE](LICENSE)。
 
 ```
 Copyright (c) 2026 exs2sfz contributors
